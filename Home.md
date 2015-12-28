@@ -1,0 +1,4 @@
+# Welcome to the OctoprintPythonAPI wiki!
+The OctoprintPythonAPI is a project somehow born out of a necessity. The intention is to provide one python-esque class which serves as interface between the Python environment and the OctoPrint API, doing all the work of managing the HTTP requests, returning the data and signalling error conditions.
+
+Currently it consists of two separate building blocks, the class definition for importing to Python projects and the command-line interface for operating the printer via the command line should a ordinary web interface be unavailable for some reason (for example, because the graphical interface on a Pi crashed and fell back to the command line).
